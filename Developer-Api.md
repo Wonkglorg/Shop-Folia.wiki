@@ -34,9 +34,16 @@ AbstractShop shop = shopService.getShopManager().getShopByContainer(location);
 //get a specific shop based on the given shop sign
 AbstractShop shop = shopService.getShopManager().getShopBySign(location);
 
-//shops can be double chests where two signs can be placed onto these can be checked distinctly by
+//shops can be double chests where two signs can be placed onto, these can be checked distinctly by
 AbstractShop shop = shopService.getShopManager().getShopIfPrimaryContainer(location);
 AbstractShop shop = shopService.getShopManager().getShopIfSecondaryContainer(location);
+```
+
+### Player Profiles
+Each player owns a PlayerProfile containing all shop relevant player data these can be retrieved via
+```java
+//for online and offline players
+PlayerProfile profile = shopService.getProfile(player);
 ```
 
 
